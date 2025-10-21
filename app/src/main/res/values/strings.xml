@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">maquis_dev</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="diminuer_quantite">Diminuer la quantité</string>
+    <string name="augmenter_quantite">Augmenter la quantité</string>
+    <string name="ajouter_produit">Ajouter un produit</string>
+
+    <!-- Formats pour les produits -->
+    <string name="price_format">%d FCFA</string>
+    <string name="stock_format">Stock: %d</string>
+</resources>

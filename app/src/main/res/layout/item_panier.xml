@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="8dp"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="6dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Image de la boisson avec contour arrondi élégant -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardBoissonImage"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="3dp"
+            app:strokeWidth="2dp"
+            app:strokeColor="#E8E8E8"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <ImageView
+                android:id="@+id/ivBoissonImagePanier"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/bg_image_missing"
+                android:contentDescription="@string/app_name" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Informations du produit -->
+        <LinearLayout
+            android:id="@+id/layoutInfo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="14dp"
+            android:layout_marginEnd="8dp"
+            app:layout_constraintStart_toEndOf="@id/cardBoissonImage"
+            app:layout_constraintEnd_toStartOf="@id/layoutQuantityControls"
+            app:layout_constraintTop_toTopOf="@id/cardBoissonImage"
+            app:layout_constraintBottom_toBottomOf="@id/cardBoissonImage">
+
+            <TextView
+                android:id="@+id/tvNomProduitPanier"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.Material3.TitleSmall"
+                android:textStyle="bold"
+                android:textColor="#1A1A1A"
+                android:maxLines="2"
+                android:ellipsize="end"
+                tools:text="Coca Cola" />
+
+            <TextView
+                android:id="@+id/tvPrixProduitPanier"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textAppearance="@style/TextAppearance.Material3.BodyLarge"
+                android:textStyle="bold"
+                android:textColor="#2E7D32"
+                tools:text="500 FCFA" />
+
+            <TextView
+                android:id="@+id/tvQuantitePanier"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textAppearance="@style/TextAppearance.Material3.BodySmall"
+                android:textColor="#666666"
+                tools:text="Qté: 2" />
+
+        </LinearLayout>
+
+        <!-- Contrôles de quantité modernes -->
+        <LinearLayout
+            android:id="@+id/layoutQuantityControls"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/bg_quantity_control"
+            android:paddingHorizontal="6dp"
+            android:paddingVertical="6dp"
+            app:layout_constraintEnd_toStartOf="@id/btnSupprimerPanier"
+            app:layout_constraintTop_toTopOf="@id/cardBoissonImage"
+            app:layout_constraintBottom_toBottomOf="@id/cardBoissonImage">
+
+            <!-- Bouton diminuer -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDiminuer"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:text="−"
+                android:textSize="20sp"
+                android:textColor="@android:color/white"
+                android:textStyle="bold"
+                app:cornerRadius="18dp"
+                app:backgroundTint="#FF6B35"
+                app:elevation="2dp"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:padding="0dp"
+                android:minWidth="0dp"
+                android:minHeight="0dp"
+                app:rippleColor="#FFFFFF"
+                android:contentDescription="Diminuer quantité"/>
+
+            <!-- Affichage quantité -->
+            <TextView
+                android:id="@+id/tvQuantiteAffichage"
+                android:layout_width="36dp"
+                android:layout_height="wrap_content"
+                android:text="1"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1A1A1A"
+                android:gravity="center"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="8dp"
+                tools:text="5"/>
+
+            <!-- Bouton augmenter -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAugmenter"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:text="+"
+                android:textSize="20sp"
+                android:textColor="@android:color/white"
+                android:textStyle="bold"
+                app:cornerRadius="18dp"
+                app:backgroundTint="#4CAF50"
+                app:elevation="2dp"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:padding="0dp"
+                android:minWidth="0dp"
+                android:minHeight="0dp"
+                app:rippleColor="#FFFFFF"
+                android:contentDescription="Augmenter quantité"/>
+
+        </LinearLayout>
+
+        <!-- Bouton supprimer élégant -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSupprimerPanier"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:text="🗑"
+            android:textSize="18sp"
+            app:cornerRadius="22dp"
+            app:backgroundTint="#F44336"
+            app:elevation="3dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:padding="0dp"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:layout_marginStart="10dp"
+            app:rippleColor="#FFFFFF"
+            android:contentDescription="Supprimer du panier"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/cardBoissonImage"
+            app:layout_constraintBottom_toBottomOf="@id/cardBoissonImage" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

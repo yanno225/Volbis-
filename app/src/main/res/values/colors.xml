@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?><resources>
+    <!-- Couleurs de base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Couleurs du thème clair (Light Theme) -->
+    <!-- Le rouge que vous utilisez souvent comme couleur primaire -->
+    <color name="my_light_primary">#E53935</color>
+    <color name="my_light_on_primary">#FFFFFF</color>
+    <color name="my_light_primary_container">#FFDAD6</color>
+
+    <!-- Une couleur secondaire (par exemple, un gris foncé) -->
+    <color name="my_light_secondary">#795548</color>
+    <color name="my_light_on_secondary">#FFFFFF</color>
+    <color name="my_light_secondary_container">#FFDBCF</color>
+
+    <!-- Autres couleurs fonctionnelles -->
+    <color name="my_light_error">#B00020</color>
+    <color name="my_light_on_error">#FFFFFF</color>
+    <color name="my_light_background">#F5F5F5</color> <!-- Un gris très clair pour les fonds -->
+    <color name="my_light_surface">#FFFFFF</color> <!-- Les surfaces comme les cartes seront blanches -->
+    <color name="my_light_on_surface">#1C1B1F</color> <!-- Texte noir sur les surfaces blanches -->
+
+    <!-- Couleurs pour la Bottom Navigation -->
+    <color name="bottom_nav_selected">#E53935</color>
+    <color name="bottom_nav_unselected">#B0B0B0</color>
+    <color name="bottom_nav_background">#FFFFFF</color>
+    <color name="bottom_nav_indicator">#FFEBEE</color>
+
+    <!-- Couleurs supplémentaires pour un meilleur contraste -->
+    <color name="nav_bar_shadow">#08000000</color>
+    <color name="fab_shadow">#40E53935</color>
+
+</resources>

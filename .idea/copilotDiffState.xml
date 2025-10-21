@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/app/src/main/res/drawable/pin_dot_empty.xml">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/app/src/main/res/drawable/pin_dot_empty.xml" />
+              <option name="originalContent" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;&#10;&lt;shape xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;&#10;    android:shape=&quot;oval&quot;&gt;&#10;    &lt;stroke android:width=&quot;2dp&quot; android:color=&quot;#F40009&quot;/&gt;&#10;    &lt;solid android:color=&quot;@android:color/transparent&quot;/&gt;&#10;    &lt;size android:width=&quot;16dp&quot; android:height=&quot;16dp&quot;/&gt;&#10;&lt;/shape&gt;&#10;" />
+              <option name="updatedContent" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;&#10;&lt;shape xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;&#10;    android:shape=&quot;oval&quot;&gt;&#10;    &lt;stroke android:width=&quot;2dp&quot; android:color=&quot;#F40009&quot;/&gt;&#10;    &lt;solid android:color=&quot;@android:color/transparent&quot;/&gt;&#10;    &lt;size android:width=&quot;16dp&quot; android:height=&quot;16dp&quot;/&gt;&#10;&lt;/shape&gt;&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/app/src/main/res/xml/provider_paths.xml">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/app/src/main/res/xml/provider_paths.xml" />
+              <option name="originalContent" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;&#10;&lt;paths&gt;&#10;    &lt;cache-path name=&quot;shared_images&quot; path=&quot;/&quot;/&gt;&#10;    &lt;external-files-path name=&quot;external_files&quot; path=&quot;.&quot;/&gt;&#10;    &lt;external-path name=&quot;downloads&quot; path=&quot;Download&quot;/&gt;&#10;&lt;/paths&gt;&#10;" />
+              <option name="updatedContent" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;&#13;&#10;&lt;paths&gt;&#13;&#10;    &lt;cache-path name=&quot;shared_images&quot; path=&quot;/&quot;/&gt;&#13;&#10;    &lt;external-files-path name=&quot;external_files&quot; path=&quot;.&quot;/&gt;&#13;&#10;    &lt;external-path name=&quot;downloads&quot; path=&quot;Download&quot;/&gt;&#13;&#10;&lt;/paths&gt;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

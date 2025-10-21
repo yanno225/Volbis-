@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.dev.maquis_mobile.ui.home.HomeFragment"
+        android:label="Accueil"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/commandesFragment"
+        android:name="com.dev.maquis_mobile.CommandesFragment"
+        android:label="Commandes"
+        tools:layout="@layout/fragment_commandes" />
+
+    <fragment
+        android:id="@+id/ventesFragment"
+        android:name="com.dev.maquis_mobile.VentesFragment"
+        android:label="Ventes"
+        tools:layout="@layout/fragment_ventes" />
+
+    <fragment
+        android:id="@+id/profilFragment"
+        android:name="com.dev.maquis_mobile.ProfilFragment"
+        android:label="Profil"
+        tools:layout="@layout/fragment_profil" />
+
+    <dialog
+        android:id="@+id/addProductFragment"
+        android:name="com.dev.maquis_mobile.AddProductFragment"
+        android:label="Ajouter un produit"
+        tools:layout="@layout/fragment_add_product" />
+
+    <fragment
+        android:id="@+id/pinFragment"
+        android:name="com.dev.maquis_mobile.PinFragment"
+        android:label="Code PIN"
+        tools:layout="@layout/fragment_pin">
+        <action
+            android:id="@+id/action_pinFragment_to_profilFragment"
+            app:destination="@id/profilFragment"
+            app:popUpTo="@id/pinFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+</navigation>
